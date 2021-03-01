@@ -1,0 +1,1 @@
+# Use-Case Diagram HC2
