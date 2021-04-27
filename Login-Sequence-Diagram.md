@@ -1,3 +1,3 @@
 # Login Sequence Diagram 
 
-![](https://github.com/skellyr/HobbyConnnects2/blob/main/images/Make%20a%20Post%20Sequence%20Diagram.png)
+![](https://github.com/skellyr/HobbyConnnects2/blob/main/images/Login%20Sequence%20Diagram.png)
