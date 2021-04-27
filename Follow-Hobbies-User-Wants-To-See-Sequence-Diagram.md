@@ -1,3 +1,3 @@
 # Follow Hobbies User Wants To See Sequence Diagram 
 
-![](https://github.com/skellyr/HobbyConnnects2/blob/main/images/Make%20a%20Post%20Sequence%20Diagram.png)
+![](https://github.com/skellyr/HobbyConnnects2/blob/main/images/Follow%20Hobbies%20User%20Wants%20to%20See%20Sequence%20Diagram.png)
