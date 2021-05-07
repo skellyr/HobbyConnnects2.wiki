@@ -1,6 +1,6 @@
 [Functional Requirements](https://github.com/skellyr/HobbyConnnects2/wiki/Functional-Requirements-Document)
 
-[HobbyConnects Use-Case Diagram](https://github.com/skellyr/HobbyConnnects2/wiki/Functional-Requirements-Document)
+[HobbyConnects Use-Case Diagram](https://github.com/skellyr/HobbyConnnects2/wiki/HobbyConnects-Use-Case-Diagram)
 
 [Make A Post Sequence Diagram](https://github.com/skellyr/HobbyConnnects2/wiki/Make-A-Post-Sequence-Diagram)
 
